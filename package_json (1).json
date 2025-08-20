@@ -1,0 +1,37 @@
+{
+  "name": "hunter-net-frontend",
+  "version": "1.0.0",
+  "description": "Static frontend for Hunter-Net forum system",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "gh-pages -d .",
+    "test": "echo 'No tests specified'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/hunter-net-frontend.git"
+  },
+  "keywords": [
+    "hunter-net",
+    "forum",
+    "frontend",
+    "static",
+    "cyberpunk",
+    "matrix"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/hunter-net-frontend/issues"
+  },
+  "homepage": "https://yourusername.github.io/hunter-net-frontend",
+  "devDependencies": {
+    "gh-pages": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
